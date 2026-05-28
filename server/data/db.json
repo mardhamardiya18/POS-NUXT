@@ -1,0 +1,134 @@
+{
+  "users": [
+    {
+      "id": "usr_1",
+      "name": "Super Admin",
+      "username": "admin",
+      "passwordHash": "$2b$10$6deQsivB/H2UiEAQoS0Byux74FrfGDQwF1ShzIPWbo7eeygWZk0UC",
+      "role": "admin"
+    },
+    {
+      "id": "usr_2",
+      "name": "Cashier Budi",
+      "username": "budi",
+      "passwordHash": "$2b$10$6deQsivB/H2UiEAQoS0Byu/7rvhnKZ2sWFvco6beqj8szhO48eEnG",
+      "role": "cashier"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "name": "Espresso Single Shot",
+      "sku": "COF-ESP-01",
+      "category": "Coffee",
+      "price": 18000,
+      "stock": 99,
+      "image": "https://images.unsplash.com/photo-1510707577719-ee7c14d5953c?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod_2",
+      "name": "Cappuccino Hot",
+      "sku": "COF-CAP-02",
+      "category": "Coffee",
+      "price": 28000,
+      "stock": 49,
+      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod_3",
+      "name": "Matcha Latte Ice",
+      "sku": "NON-MAT-03",
+      "category": "Non-Coffee",
+      "price": 32000,
+      "stock": 39,
+      "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod_4",
+      "name": "Iced Peach Tea",
+      "sku": "TEA-PCH-04",
+      "category": "Non-Coffee",
+      "price": 24000,
+      "stock": 79,
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod_5",
+      "name": "Butter Croissant",
+      "sku": "PAS-CRO-05",
+      "category": "Pastry",
+      "price": 25000,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod_6",
+      "name": "Chocolate Fudge Cake",
+      "sku": "PAS-FUD-06",
+      "category": "Pastry",
+      "price": 38000,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod_7",
+      "name": "Classic Club Sandwich",
+      "sku": "FOD-SND-07",
+      "category": "Food",
+      "price": 42000,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod_8",
+      "name": "Spaghetti Bolognese",
+      "sku": "FOD-SPG-08",
+      "category": "Food",
+      "price": 48000,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=500&auto=format&fit=crop&q=60"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_1779951851751",
+      "invoiceNumber": "INV-20260528-0001",
+      "dateTime": "2026-05-28T07:04:11.751Z",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "Cappuccino Hot",
+          "sku": "COF-CAP-02",
+          "price": 28000,
+          "quantity": 1,
+          "total": 28000
+        },
+        {
+          "productId": "prod_3",
+          "name": "Matcha Latte Ice",
+          "sku": "NON-MAT-03",
+          "price": 32000,
+          "quantity": 1,
+          "total": 32000
+        },
+        {
+          "productId": "prod_4",
+          "name": "Iced Peach Tea",
+          "sku": "TEA-PCH-04",
+          "price": 24000,
+          "quantity": 1,
+          "total": 24000
+        }
+      ],
+      "subtotal": 84000,
+      "tax": 8400,
+      "discount": 0,
+      "total": 92400,
+      "paymentMethod": "cash",
+      "amountPaid": 100000,
+      "amountChange": 7600,
+      "cashierId": "usr_1",
+      "cashierName": "Super Admin"
+    }
+  ]
+}
